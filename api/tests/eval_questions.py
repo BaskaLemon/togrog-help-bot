@@ -1,0 +1,40 @@
+"""Questions real users would ask, with the help section that should answer each one."""
+
+EVAL_SET: list[tuple[str, str]] = [
+    ("How much can I send per day?", "Daily transfer limit"),
+    ("what is the daily limit", "Daily transfer limit"),
+    ("When does my daily limit reset?", "Daily transfer limit"),
+    ("What's the most I can top up at once?", "Top-up limit"),
+    ("can I send 10.5 tugrik", "Minimum amounts"),
+    ("I hit my limit, what now?", "What happens when I reach the limit?"),
+    ("How do I send money to a friend?", "How do I send money?"),
+    ("how do I pay someone by phone number", "How do I send money?"),
+    ("can I pay someone who doesn't have the app", "Can I send money to someone without a wallet?"),
+    ("why was my payment declined", "Why was my payment declined?"),
+    ("insufficient balance error", "Why was my payment declined?"),
+    ("I sent money to the wrong person, can I cancel?", "Can I cancel a payment?"),
+    ("are there any fees", "Are there any fees?"),
+    ("how much does a transfer cost", "Are there any fees?"),
+    ("can I get charged twice if my internet drops", "Could I be charged twice if my connection drops?"),
+    ("I tapped send two times", "Could I be charged twice if my connection drops?"),
+    ("how long do I stay logged in", "How long do I stay signed in?"),
+    ("password requirements", "What are the password rules?"),
+    ("why did I get logged out on every device", "Why was I signed out on all my devices?"),
+    ("my account is frozen", "Why is my account frozen?"),
+    ("how do I unfreeze my account", "Why is my account frozen?"),
+    ("can I change my phone number", "Can I add a phone number later?"),
+    ("how do I top up", "How do I top up or add money?"),
+    ("how can I add money to my wallet", "How do I top up or add money?"),
+    ("does a top up charge my card", "Is my card charged?"),
+    ("where do I see my top-ups", "Where can I see my top-ups?"),
+    ("Өдөрт хэдэн төгрөг шилжүүлэх вэ", "Өдөрт хэдэн төгрөг шилжүүлэх боломжтой вэ?"),
+    ("мөнгө цэнэглэх", "Мөнгө хэрхэн цэнэглэх вэ?"),
+    ("данс хаагдсан", "Данс яагаад хаагдсан бэ?"),
+]
+
+OFF_TOPIC: list[str] = [
+    "What's the weather in Paris?",
+    "who won the football match last night",
+    "write me a poem about horses",
+    "what is the capital of Australia",
+]
