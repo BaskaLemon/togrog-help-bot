@@ -1,0 +1,15 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "services": {
+    "bot": {
+      "root": "api",
+      "framework": "fastapi"
+    },
+    "web": {
+      "root": "web",
+      "framework": "nextjs",
+      "bindings": [{ "type": "service", "service": "bot", "format": "url", "env": "BOT_URL" }]
+    }
+  },
+  "rewrites": [{ "source": "/(.*)", "destination": { "service": "web" } }]
+}
